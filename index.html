@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aldon Dsouza | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">Aldon</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Work</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#goals">Goals</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <p class="greeting">Hello, I'm</p>
+            <h1>Aldon Dsouza</h1>
+            <h2>IT Graduate, AI & Software Builder</h2>
+            <p class="bio">I Build, Learn and develop My skills and Knowledge in the Field of AI and Software.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="assets/resume.pdf" target="_blank" class="btn secondary">Download Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="about-grid">
+            <div class="about-left">
+                <span class="about-label">ABOUT</span>
+                <h2 class="about-headline">From IT foundations to applied AI and software systems.</h2>
+            </div>
+        <div class="about-right">
+            <p>My foundation is in information technology, web development, and software engineering, alongside hands-on experience building client projects as co-founder of SAE TECH. I also developed strong professional experience in technical support and Amazon customer operations, where I worked with troubleshooting, clear communication, and problem resolution.</p>
+            <br>
+            <p>Today, my technical direction is applied machine learning and full-stack software development: combining Python, SQL, C#, and web technologies to build practical AI tools, explainable predictive systems, and reliable user-facing applications.</p>
+        </div>
+    </section>
+    
+    <!-- Education Section -->
+    <section id="education" class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+            <h3>Bachelor of Science in Information Technology (B.Sc. IT)</h3>
+            <p class="subtitle">Shree L. R. Tiwari Degree College (University of Mumbai) | Graduated: 2025</p>
+            <p>CGPA: 7.5 | Core Focus: Python, Databases (SQL), Software Engineering, and Applied AI.</p>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section id="experience" class="container">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="timeline">
+            <div class="card">
+                <h3>Co-Founder & Developer</h3>
+                <p class="subtitle">SAE TECH | March 2026 - Present</p>
+                <ul>
+                    <li> Co-founded an IT solutions and software engineering venture delivering custom web applications, AI-integrated tools, and end-to-end technical architecture for client projects.</li> 
+                    <li> Lead solution design, full-stack web development, and technical requirement gathering from initial discovery through deployment.</li>
+                    <li> Build and deploy practical digital products focused on clean user experience, scalable backend workflows, and reliable system performance.</li> 
+                    <li> Manage client consultations, project scoping, and cross-functional collaboration across engineering and product delivery.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Customer Service Associate (US Process)</h3>
+                <p class="subtitle">Foundever (Amazon) | Oct 2025 - Jan 2026</p>
+                <ul>
+                    <li> Managed high volume customer interactions through phone for Amazon USA customers.</li>
+                    <li> Resolved order issues, delivery delays, refunds, replacements, and account related concerns.</li>
+                    <li> Guided customers through order tracking, returns, and payment queries using internal support tools.</li>
+                    <li> Maintained strict quality metrics such as customer satisfaction score, call resolution rate, and handling time.</li>
+                    <li> Followed standard troubleshooting and escalation protocols to resolve complex cases.</li>
+                    <li> Documented every interaction accurately in the CRM system to ensure service continuity.</li>
+                    <li> Collaborated with team leads and quality analysts to maintain service standards.</li>
+                    <li> Handled peak volume periods such as sales events and holiday seasons while maintaining performance targets.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Technical Specialist & Support</h3>
+                <p class="subtitle">V Connect | Aug 2023 - Sep 2025</p>
+                <ul>
+                    <li>Handled customer inquiries through calls and emails, ensuring prompt and professional support.</li>
+                    <li>Resolved customer concerns efficiently while maintaining high service quality standards.</li>
+                    <li>Managed multiple customer interactions in a fast-paced environment.</li>
+                    <li>Collaborated with team members to improve customer satisfaction and operational performance.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Freelancing Web Developer</h3>
+                <p class="subtitle">Self-Employed | Aug 2023 - Feb 2024</p>
+                <ul>
+                    <li>Developed and customized WordPress websites for multiple clients based on their business requirements.</li>
+                    <li>Created responsive and user-friendly web pages with contact forms and interactive features.</li>
+                    <li>Implemented website updates, bug fixes, and performance improvements to enhance user experience.</li>
+                    <li>Worked directly with clients to gather requirements, provide technical solutions, and ensure project satisfaction.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="grid">
+            <div class="card project-card" onclick="window.open('https://student-risk-predictor-ycw7jidniikmrknwthhxje.streamlit.app/', '_blank')">
+                <h3>AI-Powered Student Academic Risk System</h3>
+                <p>• Developed an end-to-end machine learning system and interactive Streamlit web dashboard to predict student dropout risk.</p>
+                <p>• Implemented Random Forest and Logistic Regression classifiers on the 4,424-record UCI dataset, resolving class imbalance with balanced weighting.</p>
+                <p>• Tuned decision thresholds to achieve 89% recall on at-risk students, prioritizing proactive intervention over false alarms.</p>
+                <p>• Integrated SHAP (TreeExplainer) to provide transparent, per-student risk attribution and global feature importance.</p>
+                <p>• Built and deployed the application to Streamlit Cloud, mapping raw categorical codes into clear, human-readable domain labels for academic advisors.</p>
+                <div class="tags"><span>Python</span><span>Random Forest</span><span>SHAP</span><span>Streamlit</span></div>
+                <div class="links">
+                    <a href="https://github.com/dsouzaaldon1311-boop/student-risk-predictor/" target="_blank"><i class="fab fa-github"></i> Code</a>
+                    <span class="live-badge"><i class="fas fa-external-link-alt"></i> Live Demo</span>
+                </div>
+            </div>
+            <div class="card project-card">
+                <h3>TypeShot (Typing shooter Game)</h3>
+                <p>• Led the development of TypeShot, a Unity-based typing shooter game as the final-year B.Sc.(IT) project.</p>
+                <p>• Coordinated project planning, documentation, and team activities throughout the development lifecycle.</p>
+                <p>• Contributed to gameplay design, testing, debugging, and feature refinement to improve the overall user experience.</p>
+                <p>• Researched game mechanics and implementation approaches to support project development.</p>
+                <p>• Designed gameplay focused on improving players' typing speed and accuracy through interactive challenges</p>
+                <div class="tags"><span>C#</span><span>Unity</span><span>Game Dev</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-wrapper">
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">SQL (MySQL / SQLite)</span>
+            <span class="skill-badge">HTML5 & CSS3</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">C# & Unity</span>
+            <span class="skill-badge">Java</span>
+            <span class="skill-badge">Streamlit</span>
+            <span class="skill-badge">Git & GitHub</span>
+            <span class="skill-badge">Windows & macOS</span>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="container">
+        <h2 class="section-title">Certificates & Simulations</h2>
+        <div class="grid">
+            <div class="card cert-card" data-cert="assets/certs/Claude - AI fluency.pdf">
+                <h3>Claude Academy: AI Fluency: Framework and foundations</h3>
+                <p class="subtitle">Anthropic | December 2026</p>
+                <p>Applied the 4D Framework to structure generative AI workflows, engineer clear specifications, and evaluate model reasoning.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>            
+            <div class="card cert-card" data-cert="assets/certs/BCG - GenAI.pdf">
+                <h3>BCG X: GenAI Job Simulation</h3>
+                <p class="subtitle">Forage | September 2026</p>
+                <p>Built an AI-powered financial chatbot prototype using Python and financial data extraction.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/TATA - GenAI & DS.pdf">
+                <h3>Tata: Data Analytics Job Simulation</h3>
+                <p class="subtitle">Forage | September 2026</p>
+                <p>Performed predictive credit risk analytics and exploratory data modeling.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/British Airways - DS.pdf">
+                <h3>British Airways: Data Science Simulation</h3>
+                <p class="subtitle">Forage | September 2026</p>
+                <p>Trained predictive models to forecast customer booking conversions.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/Walmart - Advanced SE.pdf">
+                <h3>Walmart: Advanced Software Engineering</h3>
+                <p class="subtitle">Forage | September 2026</p>
+                <p>Designed relational database schemas and software architecture solutions.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/ML 1.pdf">
+                <h3>Machine Learning Basics</h3>
+                <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
+                <p>Developed foundational machine learning workflows covering data preprocessing, supervised learning, and model training.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/ML 2.pdf">
+                <h3>Performance Evaluation with Machine Learning</h3>
+                <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
+                <p>Evaluated machine learning model accuracy and generalization using validation metrics and error analysis.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/Cyber Security.pdf">
+                <h3>Introduction to Cyber Security</h3>
+                <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
+                <p>Implemented core cybersecurity principles to identify digital threats and strengthen system protection.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+	        <div class="card cert-card" data-cert="assets/certs/Python.pdf">
+                <h3>Python Training Program (30 Hours)</h3>
+                <p class="subtitle">QUASTECH (Software Development, Digital Marketing, Outsourcing, Recruitment) | Februry 2023</p>
+                <p>Built foundational Python applications using core programming concepts, control structures, and data structures.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extracurriculars & Future Goals -->
+    <section id="goals" class="container two-col">
+        <div>
+            <h2 class="section-title">Extracurriculars</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>Leadership:</strong> Vice Technical Head, Sports Core Team (SLRTDC Gymkhana Committee).</li>
+                    <li><strong>Athletics:</strong> 1st Place Inter-Departmental Volleyball & 2nd Place Basketball (Carpe Diem 2025); 2nd Place Inter-Collegiate Chess.</li>
+                    <li><strong>Languages:</strong> IELTS - 7.5/9, Currently studying Korean (LKWU). </li>
+                </ul>
+            </div>
+        </div>
+        <div>
+            <h2 class="section-title">Future Goals</h2>
+            <div class="card">
+                <p>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Let's connect!</p>
+        <div class="socials">
+            <a href="https://github.com/dsouzaaldon1311-boop" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/aldon-dsouza-427732258/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:dsouzaaldon1311@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p class="copyright">© 2026 Aldon Dsouza. Built with HTML, CSS & JS.</p>
+    </footer>
+
+    <!-- Certificate Pop-Up Modal -->
+    <div id="certModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content-wrapper">
+            <img id="certImage" src="" alt="Certificate Preview" style="display: none;">
+            <iframe id="certPdf" src="" style="display: none;"></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
