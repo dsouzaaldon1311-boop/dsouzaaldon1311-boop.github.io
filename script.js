@@ -279,10 +279,18 @@ document.querySelectorAll(".quest-gallery img").forEach((img) => {
 });
 
 // ==========================================
-// SECRET TERMINAL TOGGLE (` or ~ key)
+// GLOBAL KEYBOARD SHORTCUTS (` / ~ and Esc)
 // ==========================================
 document.addEventListener("keydown", (e) => {
-    // Ignore if user is currently typing inside an input/textarea
+    // Allow Escape even when typing inside terminalInput or tsInput
+    if (e.key === "Escape") {
+        if (secretTerminal.style.display === "flex") closeTerminal();
+        if (typeshotModal.style.display === "flex") typeshotModal.style.display = "none";
+        if (modal.style.display === "flex") closeCertModal();
+        return;
+    }
+
+    // Ignore ` / ~ toggle while typing inside an input/textarea
     if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
 
     if (e.key === "~" || e.key === "`" || e.code === "Backquote") {
@@ -292,9 +300,5 @@ document.addEventListener("keydown", (e) => {
         } else {
             openTerminal();
         }
-    }
-
-    if (e.key === "Escape" && secretTerminal.style.display === "flex") {
-        closeTerminal();
     }
 });
