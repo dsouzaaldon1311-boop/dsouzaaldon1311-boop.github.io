@@ -240,7 +240,12 @@ const ukStops = {
         alt: "Mana Village Gorge",
         caption: "Standing over roaring glacial waters in Mana—officially India's first village right on the border."
     }
+    
 };
+Object.values(ukStops).forEach((stop) => {
+    const preload = new Image();
+    preload.src = stop.img;
+});
 
 const ukPills = document.querySelectorAll("#uttarakhandPills .stop-pill");
 const ukImg = document.getElementById("ukQuestImg");
