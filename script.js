@@ -101,7 +101,7 @@ function appendTerminalLine(htmlText) {
 
 const terminalCommands = {
     help: () => `Available commands: <span class="term-cmd">whoami</span>, <span class="term-cmd">quests</span>, <span class="term-cmd">links</span>, <span class="term-cmd">stack</span>, <span class="term-cmd">clear</span>`,
-    whoami: () => `Aldon Dsouza — IT grad, SAE TECH co-founder, and builder of human-in-the-loop AI & open-networking systems. Part coder, part chaos, fully curious.`,
+    whoami: () => `Aldon Dsouza - IT grad, SAE TECH co-founder, and builder of human-in-the-loop AI & open-networking systems. Part coder, part chaos, fully curious.`,
     quests: () => `🏆 Side Quests: 1st Place Inter-Dept Volleyball | 2nd Place Basketball | 2nd Place Chess | Vintage watch collector & fragrance layering nerd.`,
     stack: () => `⚙️ Core Stack: Python, Scikit-Learn, SHAP, Streamlit, C# & Unity, SQL, Git, and NVIDIA SONiC (BGP/VLAN).`,
     links: () => `🔗 Connect:<br>
