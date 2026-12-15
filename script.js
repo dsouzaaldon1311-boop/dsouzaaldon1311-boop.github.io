@@ -278,12 +278,6 @@ document.querySelectorAll(".quest-gallery img").forEach((img) => {
     });
 });
 
-chaosTrigger.addEventListener("click", startMiniTypeshot);
-closeTypeshotBtn.addEventListener("click", () => { typeshotModal.style.display = "none"; });
-typeshotModal.addEventListener("click", (e) => {
-    if (e.target === typeshotModal) typeshotModal.style.display = "none";
-});
-
 // ==========================================
 // SECRET TERMINAL TOGGLE (` or ~ key)
 // ==========================================
@@ -293,14 +287,14 @@ document.addEventListener("keydown", (e) => {
 
     if (e.key === "~" || e.key === "`" || e.code === "Backquote") {
         e.preventDefault();
-        const isOpen = terminalModal.style.display === "flex";
-        terminalModal.style.display = isOpen ? "none" : "flex";
-        if (!isOpen && terminalInput) {
-            setTimeout(() => terminalInput.focus(), 50);
+        if (secretTerminal.style.display === "flex") {
+            closeTerminal();
+        } else {
+            openTerminal();
         }
     }
 
-    if (e.key === "Escape" && terminalModal.style.display === "flex") {
-        terminalModal.style.display = "none";
+    if (e.key === "Escape" && secretTerminal.style.display === "flex") {
+        closeTerminal();
     }
 });
