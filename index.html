@@ -11,16 +11,16 @@
 
     <!-- Navigation -->
     <nav class="navbar">
-        <a href="#home" class="logo">Aldon</a>
+        <a href="#home" class="logo">Aldon<span>.</span></a>
         <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#experience">Work</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Work</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#education">Education</a></li>
             <li><a href="#goals">Goals</a></li>
+            <li><a href="#quests">Quest</a></li>
         </ul>
     </nav>
 
@@ -30,7 +30,7 @@
             <p class="greeting">Hello, I'm</p>
             <h1>Aldon Dsouza</h1>
             <h2>IT Graduate, AI & Software Builder</h2>
-            <p class="bio">I Build, Learn and develop My skills and Knowledge in the Field of AI and Software.</p>
+            <p class="bio">Part coder, part <span id="chaosTrigger" class="chaos-word" title="Click to launch Mini-TypeShot">chaos</span>, fully curious: leveling up my AI and software game one bug at a time.</p>
             <div class="hero-btns">
                 <a href="#projects" class="btn primary">View My Work</a>
                 <a href="assets/resume.pdf" target="_blank" class="btn secondary">Download Resume</a>
@@ -45,49 +45,80 @@
                 <span class="about-label">ABOUT</span>
                 <h2 class="about-headline">From IT foundations to applied AI and software systems.</h2>
             </div>
-        <div class="about-right">
-            <p>My foundation is in information technology, web development, and software engineering, alongside hands-on experience building client projects as co-founder of SAE TECH. I also developed strong professional experience in technical support and Amazon customer operations, where I worked with troubleshooting, clear communication, and problem resolution.</p>
-            <br>
-            <p>Today, my technical direction is applied machine learning and full-stack software development: combining Python, SQL, C#, and web technologies to build practical AI tools, explainable predictive systems, and reliable user-facing applications.</p>
+            <div class="about-right">
+                <p>My foundation is in information technology, web development, and software engineering, alongside hands-on experience architecting web and AI solutions as co-founder of SAE TECH. I also developed strong professional experience in technical support and Amazon customer operations, where I worked with troubleshooting, clear communication, and problem resolution.</p>
+                <p>Today, my technical direction is applied machine learning and full-stack software development: combining Python, SQL, C#, and web technologies to build practical AI tools, explainable predictive systems, and reliable user-facing applications.</p>
+            </div>
         </div>
     </section>
-    
-    <!-- Education Section -->
-    <section id="education" class="container">
-        <h2 class="section-title">Education</h2>
-        <div class="card">
-            <h3>Bachelor of Science in Information Technology (B.Sc. IT)</h3>
-            <p class="subtitle">Shree L. R. Tiwari Degree College (University of Mumbai) | Graduated: 2025</p>
-            <p>CGPA: 7.5 | Core Focus: Python, Databases (SQL), Software Engineering, and Applied AI.</p>
+
+    <!-- Projects Section -->
+    <section id="projects" class="container">
+        <span class="chapter-tag">CHAPTER I // THE LAB</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="grid">
+            <div class="card project-card" onclick="window.open('https://student-risk-predictor-ycw7jidniikmrknwthhxje.streamlit.app/', '_blank')">
+                <h3>AI-Powered Student Academic Risk System</h3>
+                <p>• Developed an end-to-end machine learning system and interactive Streamlit web dashboard to predict student dropout risk.</p>
+                <p>• Implemented Random Forest and Logistic Regression classifiers on the 4,424-record UCI dataset, resolving class imbalance with balanced weighting.</p>
+                <p>• Tuned decision thresholds to achieve 89% recall on at-risk students, prioritizing proactive intervention over false alarms.</p>
+                <p>• Integrated SHAP (TreeExplainer) to provide transparent, per-student risk attribution and global feature importance.</p>
+                <p>• Built and deployed the application to Streamlit Cloud, mapping raw categorical codes into clear, human-readable domain labels for academic advisors.</p>
+                <div class="tags"><span>Python</span><span>Random Forest</span><span>SHAP</span><span>Streamlit</span></div>
+                <div class="links">
+                    <a href="https://github.com/dsouzaaldon1311-boop/student-risk-predictor/" target="_blank" onclick="event.stopPropagation()"><i class="fab fa-github"></i> Code</a>
+                    <span class="live-badge"><i class="fas fa-external-link-alt"></i> Live Demo</span>
+                </div>
+            </div>
+            <div class="card project-card">
+                <h3>TypeShot (Typing Shooter Game)</h3>
+                <p>• Led the development of TypeShot, a Unity-based typing shooter game as the final-year B.Sc.(IT) project.</p>
+                <p>• Coordinated project planning, documentation, and team activities throughout the development lifecycle.</p>
+                <p>• Contributed to gameplay design, testing, debugging, and feature refinement to improve the overall user experience.</p>
+                <p>• Researched game mechanics and implementation approaches to support project development.</p>
+                <p>• Designed gameplay focused on improving players' typing speed and accuracy through interactive challenges.</p>
+                <div class="tags"><span>C#</span><span>Unity</span><span>Game Dev</span></div>
+            </div>
+            <div class="card project-card">
+                <div class="card-header-flex">
+                    <h3>Customer Support Triage & Handoff Assistant</h3>
+                    <span class="status-badge">In Development</span>
+                </div>
+                <p>• Designing a read-only conversational intake assistant that gathers customer issue details and asks targeted follow-up questions prior to live agent escalation.</p>
+                <p>• Structuring automated context summaries to transfer directly to Customer Service Associates, eliminating repetitive customer explanations and reducing Average Handle Time (AHT).</p>
+                <p>• Enforcing strict permission guardrails - preventing autonomous account edits, refunds, or policy overrides while keeping human agents in full control.</p>
+                <div class="tags"><span>Python</span><span>Generative AI</span><span>Prompt Engineering</span><span>Streamlit</span></div>
+            </div>
         </div>
     </section>
 
     <!-- Work Experience Section -->
     <section id="experience" class="container">
+        <span class="chapter-tag">CHAPTER II // THE FIELD</span>
         <h2 class="section-title">Work Experience</h2>
         <div class="timeline">
             <div class="card">
                 <h3>Co-Founder & Developer</h3>
                 <p class="subtitle">SAE TECH | March 2026 - Present</p>
                 <ul>
-                    <li> Co-founded an IT solutions and software engineering venture delivering custom web applications, AI-integrated tools, and end-to-end technical architecture for client projects.</li> 
-                    <li> Lead solution design, full-stack web development, and technical requirement gathering from initial discovery through deployment.</li>
-                    <li> Build and deploy practical digital products focused on clean user experience, scalable backend workflows, and reliable system performance.</li> 
-                    <li> Manage client consultations, project scoping, and cross-functional collaboration across engineering and product delivery.</li>
+                    <li>Co-founded an IT solutions and software engineering venture delivering custom web applications, AI-integrated tools, and end-to-end technical architecture for client projects.</li>
+                    <li>Lead solution design, full-stack web development, and technical requirement gathering from initial discovery through deployment.</li>
+                    <li>Build and deploy practical digital products focused on clean user experience, scalable backend workflows, and reliable system performance.</li>
+                    <li>Manage client consultations, project scoping, and cross-functional collaboration across engineering and product delivery.</li>
                 </ul>
             </div>
             <div class="card">
                 <h3>Customer Service Associate (US Process)</h3>
                 <p class="subtitle">Foundever (Amazon) | Oct 2025 - Jan 2026</p>
                 <ul>
-                    <li> Managed high volume customer interactions through phone for Amazon USA customers.</li>
-                    <li> Resolved order issues, delivery delays, refunds, replacements, and account related concerns.</li>
-                    <li> Guided customers through order tracking, returns, and payment queries using internal support tools.</li>
-                    <li> Maintained strict quality metrics such as customer satisfaction score, call resolution rate, and handling time.</li>
-                    <li> Followed standard troubleshooting and escalation protocols to resolve complex cases.</li>
-                    <li> Documented every interaction accurately in the CRM system to ensure service continuity.</li>
-                    <li> Collaborated with team leads and quality analysts to maintain service standards.</li>
-                    <li> Handled peak volume periods such as sales events and holiday seasons while maintaining performance targets.</li>
+                    <li>Managed high volume customer interactions through phone for Amazon USA customers.</li>
+                    <li>Resolved order issues, delivery delays, refunds, replacements, and account related concerns.</li>
+                    <li>Guided customers through order tracking, returns, and payment queries using internal support tools.</li>
+                    <li>Maintained strict quality metrics such as customer satisfaction score, call resolution rate, and handling time.</li>
+                    <li>Followed standard troubleshooting and escalation protocols to resolve complex cases.</li>
+                    <li>Documented every interaction accurately in the CRM system to ensure service continuity.</li>
+                    <li>Collaborated with team leads and quality analysts to maintain service standards.</li>
+                    <li>Handled peak volume periods such as sales events and holiday seasons while maintaining performance targets.</li>
                 </ul>
             </div>
             <div class="card">
@@ -113,61 +144,67 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="container">
-        <h2 class="section-title">Projects</h2>
-        <div class="grid">
-            <div class="card project-card" onclick="window.open('https://student-risk-predictor-ycw7jidniikmrknwthhxje.streamlit.app/', '_blank')">
-                <h3>AI-Powered Student Academic Risk System</h3>
-                <p>• Developed an end-to-end machine learning system and interactive Streamlit web dashboard to predict student dropout risk.</p>
-                <p>• Implemented Random Forest and Logistic Regression classifiers on the 4,424-record UCI dataset, resolving class imbalance with balanced weighting.</p>
-                <p>• Tuned decision thresholds to achieve 89% recall on at-risk students, prioritizing proactive intervention over false alarms.</p>
-                <p>• Integrated SHAP (TreeExplainer) to provide transparent, per-student risk attribution and global feature importance.</p>
-                <p>• Built and deployed the application to Streamlit Cloud, mapping raw categorical codes into clear, human-readable domain labels for academic advisors.</p>
-                <div class="tags"><span>Python</span><span>Random Forest</span><span>SHAP</span><span>Streamlit</span></div>
-                <div class="links">
-                    <a href="https://github.com/dsouzaaldon1311-boop/student-risk-predictor/" target="_blank"><i class="fab fa-github"></i> Code</a>
-                    <span class="live-badge"><i class="fas fa-external-link-alt"></i> Live Demo</span>
-                </div>
-            </div>
-            <div class="card project-card">
-                <h3>TypeShot (Typing shooter Game)</h3>
-                <p>• Led the development of TypeShot, a Unity-based typing shooter game as the final-year B.Sc.(IT) project.</p>
-                <p>• Coordinated project planning, documentation, and team activities throughout the development lifecycle.</p>
-                <p>• Contributed to gameplay design, testing, debugging, and feature refinement to improve the overall user experience.</p>
-                <p>• Researched game mechanics and implementation approaches to support project development.</p>
-                <p>• Designed gameplay focused on improving players' typing speed and accuracy through interactive challenges</p>
-                <div class="tags"><span>C#</span><span>Unity</span><span>Game Dev</span></div>
-            </div>
-        </div>
-    </section>
-
     <!-- Skills Section -->
     <section id="skills" class="container">
+        <span class="chapter-tag">TOOLKIT // CORE STACK</span>
         <h2 class="section-title">Skills</h2>
-        <div class="skills-wrapper">
-            <span class="skill-badge">Python</span>
-            <span class="skill-badge">SQL (MySQL / SQLite)</span>
-            <span class="skill-badge">HTML5 & CSS3</span>
-            <span class="skill-badge">JavaScript</span>
-            <span class="skill-badge">C# & Unity</span>
-            <span class="skill-badge">Java</span>
-            <span class="skill-badge">Streamlit</span>
-            <span class="skill-badge">Git & GitHub</span>
-            <span class="skill-badge">Windows & macOS</span>
+        <div class="grid">
+            <div class="card">
+                <h3>AI & Machine Learning</h3>
+                <ul class="skills-wrapper">
+                    <li class="skill-badge">Python</li>
+                    <li class="skill-badge">Machine Learning</li>
+                    <li class="skill-badge">Generative AI</li>
+                    <li class="skill-badge">Scikit-Learn</li>
+                    <li class="skill-badge">SHAP (Explainable AI)</li>
+                    <li class="skill-badge">Prompt Engineering</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Software & Web Development</h3>
+                <ul class="skills-wrapper">
+                    <li class="skill-badge">SQL (MySQL / SQLite)</li>
+                    <li class="skill-badge">JavaScript</li>
+                    <li class="skill-badge">HTML5 & CSS3</li>
+                    <li class="skill-badge">Streamlit</li>
+                    <li class="skill-badge">C# & Unity</li>
+                    <li class="skill-badge">Java</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Infrastructure & Developer Tools</h3>
+                <ul class="skills-wrapper">
+                    <li class="skill-badge">Git & GitHub</li>
+                    <li class="skill-badge">SONiC & Networking (BGP / VLAN)</li>
+                    <li class="skill-badge">Linux / Windows & macOS</li>
+                </ul>
+            </div>
         </div>
     </section>
 
     <!-- Certificates Section -->
     <section id="certificates" class="container">
+        <span class="chapter-tag">CHAPTER III // THE ARSENAL</span>
         <h2 class="section-title">Certificates & Simulations</h2>
         <div class="grid">
+            <div class="card cert-card" data-cert="assets/certs/SONiC NVIDIA.pdf">
+                <h3>SONiC Essentials by NVIDIA</h3>
+                <p class="subtitle">NVIDIA | December 2026</p>
+                <p>Gained foundational expertise in Software for Open Networking in the Cloud (SONiC) architecture, CLI configuration, and open-source network switch management.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
             <div class="card cert-card" data-cert="assets/certs/Claude - AI fluency.pdf">
                 <h3>Claude Academy: AI Fluency: Framework and foundations</h3>
                 <p class="subtitle">Anthropic | December 2026</p>
                 <p>Applied the 4D Framework to structure generative AI workflows, engineer clear specifications, and evaluate model reasoning.</p>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
-            </div>            
+            </div>
+            <div class="card cert-card" data-cert="assets/certs/NVIDIA Support.pdf">
+                <h3>NVIDIA Enterprise Support Portal</h3>
+                <p class="subtitle">NVIDIA | December 2026</p>
+                <p>Navigated the NVIDIA Enterprise Support Portal to manage support cases, access enterprise documentation, and streamline technical troubleshooting workflows.</p>
+                <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
+            </div>
             <div class="card cert-card" data-cert="assets/certs/BCG - GenAI.pdf">
                 <h3>BCG X: GenAI Job Simulation</h3>
                 <p class="subtitle">Forage | September 2026</p>
@@ -210,31 +247,140 @@
                 <p>Implemented core cybersecurity principles to identify digital threats and strengthen system protection.</p>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-	        <div class="card cert-card" data-cert="assets/certs/Python.pdf">
+            <div class="card cert-card" data-cert="assets/certs/Python.pdf">
                 <h3>Python Training Program (30 Hours)</h3>
-                <p class="subtitle">QUASTECH (Software Development, Digital Marketing, Outsourcing, Recruitment) | Februry 2023</p>
+                <p class="subtitle">QUASTECH (Software Development, Digital Marketing, Outsourcing, Recruitment) | February 2023</p>
                 <p>Built foundational Python applications using core programming concepts, control structures, and data structures.</p>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
         </div>
     </section>
 
+    <!-- Education Section -->
+    <section id="education" class="container">
+        <span class="chapter-tag">ACADEMICS // FOUNDATION</span>
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+            <h3>Bachelor of Science in Information Technology (B.Sc. IT)</h3>
+            <p class="subtitle">Shree L. R. Tiwari Degree College (University of Mumbai) | Graduated: 2025</p>
+            <p>CGPA: 7.5 | Core Focus: Python, Databases (SQL), Software Engineering, and Applied AI.</p>
+        </div>
+    </section>
+
     <!-- Extracurriculars & Future Goals -->
     <section id="goals" class="container two-col">
         <div>
+            <span class="chapter-tag">CHAPTER IV // BEYOND CODE</span>
             <h2 class="section-title">Extracurriculars</h2>
             <div class="card">
                 <ul>
                     <li><strong>Leadership:</strong> Vice Technical Head, Sports Core Team (SLRTDC Gymkhana Committee).</li>
-                    <li><strong>Athletics:</strong> 1st Place Inter-Departmental Volleyball & 2nd Place Basketball (Carpe Diem 2025); 2nd Place Inter-Collegiate Chess.</li>
-                    <li><strong>Languages:</strong> IELTS - 7.5/9, Currently studying Korean (LKWU). </li>
+                    <li><strong>Athletics:</strong> 1st Place Inter-Departmental Volleyball &amp; 2nd Place Basketball (Carpe Diem 2025); 2nd Place Inter-Collegiate Chess.</li>
+                    <li><strong>Languages:</strong> IELTS - 7.5/9, Currently studying Korean (LKWU).</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <div class="quest-top" style="margin-bottom: 0.6rem;">
+                    <h3 style="font-size: 1.05rem;">Research Interests</h3>
+                    <span class="quest-badge active">Exploring</span>
+                </div>
+                <ul>
+                    <li><strong>Explainable AI (XAI):</strong> Transparent model attribution (SHAP) and calibrated decision thresholds for high-stakes human workflows.</li>
+                    <li><strong>Human-in-the-Loop Systems:</strong> Safe conversational triage, guardrail design, and AI augmentation that keeps human operators in control.</li>
+                    <li><strong>Open Cloud Networking:</strong> Disaggregated network operating systems (SONiC) and resilient distributed infrastructure.</li>
                 </ul>
             </div>
         </div>
+
         <div>
+            <span class="chapter-tag">CHAPTER V // NEXT HORIZONS</span>
             <h2 class="section-title">Future Goals</h2>
-            <div class="card">
-                <p>.</p>
+            <div class="card goals-card">
+                <p class="goals-intro">Building human-centric AI systems, growing real-world ventures, and taking the work on the road.</p>
+                <div class="goal-item">
+                    <span class="goal-num">01</span>
+                    <div>
+                        <h4>Build Human-Centric AI Augmentation &amp; Infrastructure</h4>
+                        <p>Push deeper into explainable ML, decision-support tools, and open-source cloud networking - designing systems that augment human judgment on top of rock-solid infrastructure.</p>
+                    </div>
+                </div>
+                <div class="goal-item">
+                    <span class="goal-num">02</span>
+                    <div>
+                        <h4>Scale SAE TECH Into a Location-Independent Hub</h4>
+                        <p>Evolve SAE TECH from early-stage client builds into a structured engineering practice with a dedicated workspace - shipping custom software and augmentation tools from my desk or on the move.</p>
+                    </div>
+                </div>
+                <div class="goal-item">
+                    <span class="goal-num">03</span>
+                    <div>
+                        <h4>Work, Roam &amp; Build Global Connections</h4>
+                        <p>Combine remote systems engineering with travel - exploring new cities, collaborating across international tech ecosystems, and building genuine, high-signal relationships worldwide.</p>
+                    </div>
+                </div>
+                <div class="goal-item stealth-goal">
+                    <span class="goal-num">04</span>
+                    <div>
+                        <h4>Stealth Chapter <span class="quest-badge loading">Loading...</span></h4>
+                        <p>Sharpening my research fundamentals and studying Korean on the side for a major academic leap ahead. <em>Stay tuned.</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roaming & Side Quests -->
+    <section id="quests" class="container">
+        <span class="chapter-tag">CHAPTER VI // FIELD LOGBOOK</span>
+        <h2 class="section-title">Roaming &amp; Side Quests</h2>
+        <div class="quest-grid">
+            <div class="quest-item">
+                <div class="quest-top">
+                    <strong>01 · Mumbai (Base Camp)</strong>
+                    <span class="quest-badge active">Active</span>
+                </div>
+                <div class="quest-gallery single">
+                    <img src="assets/quests/mumbai.jpg" alt="Mumbai Base Camp">
+                </div>
+                <p class="quest-caption">Local trains, late-night debugging, and golden Myanmar-inspired architecture right in Mumbai's backyard.</p>
+            </div>
+
+            <div class="quest-item">
+                <div class="quest-top">
+                    <strong>02 · The Uttarakhand Expedition</strong>
+                    <span class="quest-badge done">Completed</span>
+                </div>
+                <div class="stop-pills" id="uttarakhandPills">
+                    <button type="button" class="stop-pill active" data-stop="rishikesh">Rishikesh</button>
+                    <button type="button" class="stop-pill" data-stop="kedarnath">Kedarnath</button>
+                    <button type="button" class="stop-pill" data-stop="badrinath">Badrinath</button>
+                    <button type="button" class="stop-pill" data-stop="mana">Mana Village</button>
+                </div>
+                <div class="quest-gallery single">
+                    <img id="ukQuestImg" src="assets/quests/rishikesh.jpg" alt="Rishikesh Rafting">
+                </div>
+                <p id="ukQuestCaption" class="quest-caption">Trading terminal screens for white-water rapids and river breezes in Rishikesh.</p>
+            </div>
+
+            <div class="quest-item">
+                <div class="quest-top">
+                    <strong>03 · Dubai &amp; Al Seef</strong>
+                    <span class="quest-badge done">Completed</span>
+                </div>
+                <div class="quest-gallery double">
+                    <img src="assets/quests/al sheef.jpg" alt="Al Seef Creek">
+                    <img src="assets/quests/burjuman.jpg" alt="Burjuman">
+                </div>
+                <p class="quest-caption">Creekside old-town alleys by day, futuristic skylines and theme parks by night.</p>
+            </div>
+
+            <div class="quest-item">
+                <div class="quest-top">
+                    <strong>04 · Next Coordinate</strong>
+                    <span class="quest-badge loading">Loading...</span>
+                </div>
+                <p class="quest-caption">Packing light, practicing Hangul, and keeping the next pin strictly classified.</p>
             </div>
         </div>
     </section>
@@ -247,7 +393,15 @@
             <a href="https://www.linkedin.com/in/aldon-dsouza-427732258/" target="_blank"><i class="fab fa-linkedin"></i></a>
             <a href="mailto:dsouzaaldon1311@gmail.com"><i class="fas fa-envelope"></i></a>
         </div>
-        <p class="copyright">© 2026 Aldon Dsouza. Built with HTML, CSS & JS.</p>
+        <div class="footer-meta">
+            <p class="copyright">© 2026 Aldon Dsouza. Built with HTML, CSS & JS.</p>
+            <div class="footer-widgets">
+                <span id="wristClock" class="wrist-clock" title="Current Wrist Check: All-Black Minimalist // Ready for the next time zone">
+                    <i class="far fa-clock"></i> <span id="istTime">--:-- IST</span>
+                </span>
+                <button id="terminalHintBtn" class="terminal-hint" title="Open Secret Terminal">[ press ~ ]</button>
+            </div>
+        </div>
     </footer>
 
     <!-- Certificate Pop-Up Modal -->
@@ -256,6 +410,40 @@
         <div class="modal-content-wrapper">
             <img id="certImage" src="" alt="Certificate Preview" style="display: none;">
             <iframe id="certPdf" src="" style="display: none;"></iframe>
+        </div>
+    </div>
+
+    <!-- Secret Terminal Modal (~) -->
+    <div id="secretTerminal" class="easter-modal">
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <span>aldon@roam-box:~ (zsh)</span>
+                <button id="closeTerminal" class="easter-close">&times;</button>
+            </div>
+            <div id="terminalOutput" class="terminal-body">
+                <p class="term-accent">Welcome to Aldon's Logbook Terminal v2.6</p>
+                <p>Type <span class="term-cmd">help</span> to see available commands, or press <span class="term-cmd">Esc</span> to exit.</p>
+            </div>
+            <div class="terminal-input-row">
+                <span class="term-prompt">aldon@portfolio:~$</span>
+                <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type a command...">
+            </div>
+        </div>
+    </div>
+
+    <!-- Mini-TypeShot Easter Egg Modal ("chaos" click) -->
+    <div id="typeshotModal" class="easter-modal">
+        <div class="typeshot-window">
+            <div class="terminal-header">
+                <span>MINI-TYPESHOT // SYSTEM OVERRIDE</span>
+                <button id="closeTypeshot" class="easter-close">&times;</button>
+            </div>
+            <div class="typeshot-body">
+                <p class="typeshot-sub">Type the target keyword below to clear incoming system bugs (<span id="tsProgress">0</span>/6)</p>
+                <div id="tsTargetWord" class="ts-target">PYTHON</div>
+                <input type="text" id="tsInput" class="ts-input" autocomplete="off" spellcheck="false" placeholder="TYPE HERE...">
+                <p id="tsFeedback" class="ts-feedback"></p>
+            </div>
         </div>
     </div>
 
