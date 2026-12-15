@@ -341,7 +341,7 @@
                     <span class="quest-badge active">Active</span>
                 </div>
                 <div class="quest-gallery single">
-                    <img src="assets/quests/mumbai.jpg" alt="Mumbai Base Camp">
+                    <img src="assets/quests/mumbai.webp" alt="Mumbai Base Camp">
                 </div>
                 <p class="quest-caption">Local trains, late-night debugging, and golden Myanmar-inspired architecture right in Mumbai's backyard.</p>
             </div>
@@ -358,7 +358,7 @@
                     <button type="button" class="stop-pill" data-stop="mana">Mana Village</button>
                 </div>
                 <div class="quest-gallery single">
-                    <img id="ukQuestImg" src="assets/quests/rishikesh.jpg" alt="Rishikesh Rafting">
+                    <img id="ukQuestImg" src="assets/quests/rishikesh.webp" alt="Rishikesh Rafting">
                 </div>
                 <p id="ukQuestCaption" class="quest-caption">Trading terminal screens for white-water rapids and river breezes in Rishikesh.</p>
             </div>
@@ -369,8 +369,8 @@
                     <span class="quest-badge done">Completed</span>
                 </div>
                 <div class="quest-gallery double">
-                    <img src="assets/quests/al sheef.jpg" alt="Al Seef Creek">
-                    <img src="assets/quests/burjuman.jpg" alt="Burjuman">
+                    <img src="assets/quests/al sheef.webp" alt="Al Seef Creek">
+                    <img src="assets/quests/burjuman.webp" alt="Burjuman">
                 </div>
                 <p class="quest-caption">Creekside old-town alleys by day, futuristic skylines and theme parks by night.</p>
             </div>
@@ -448,5 +448,12 @@
     </div>
 
     <script src="script.js"></script>
+    
+    <!-- Keep Quest 02 stop images cached & decoded in memory -->
+    <div style="display: none;" aria-hidden="true">
+        <img src="assets/quests/kedarnath.webp" alt="" fetchpriority="low">
+        <img src="assets/quests/badrinath.webp" alt="" fetchpriority="low">
+        <img src="assets/quests/mana.webp" alt="" fetchpriority="low">
+    </div>
 </body>
 </html>

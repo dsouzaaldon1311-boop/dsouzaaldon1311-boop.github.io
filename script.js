@@ -221,22 +221,22 @@ typeshotModal.addEventListener("click", (e) => {
 // ==========================================
 const ukStops = {
     rishikesh: {
-        img: "assets/quests/rishikesh.jpg",
+        img: "assets/quests/rishikesh.webp",
         alt: "Rishikesh Rafting",
         caption: "Trading terminal screens for white-water rapids and river breezes in Rishikesh."
     },
     kedarnath: {
-        img: "assets/quests/kedarnath.jpg",
+        img: "assets/quests/kedarnath.webp",
         alt: "Kedarnath Peak at Dusk",
         caption: "High-altitude air, freezing dusk winds, and towering Himalayan peaks at Kedarnath."
     },
     badrinath: {
-        img: "assets/quests/badrinath.jpg",
+        img: "assets/quests/badrinath.webp",
         alt: "Badrinath Temple",
         caption: "Bright colors against rugged mountain walls—next checkpoint cleared in Badrinath."
     },
     mana: {
-        img: "assets/quests/mana.jpg",
+        img: "assets/quests/mana.webp",
         alt: "Mana Village Gorge",
         caption: "Standing over roaring glacial waters in Mana—officially India's first village right on the border."
     }
