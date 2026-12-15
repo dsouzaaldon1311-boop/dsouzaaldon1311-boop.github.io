@@ -35,11 +35,11 @@ certCards.forEach(card => {
         if (filePath.toLowerCase().endsWith(".pdf")) {
             certImg.style.display = "none";
             certPdf.style.display = "block";
-            certPdf.src = filePath + "#toolbar=0&navpanes=0&scrollbar=0";
+            certPdf.src = encodeURI(filePath) + "#toolbar=0&navpanes=0&scrollbar=0";
         } else {
             certPdf.style.display = "none";
             certImg.style.display = "block";
-            certImg.src = filePath;
+            certImg.src = encodeURI(filePath);
         }
     });
 });
