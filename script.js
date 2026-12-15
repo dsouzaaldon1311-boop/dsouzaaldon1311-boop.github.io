@@ -284,20 +284,23 @@ typeshotModal.addEventListener("click", (e) => {
     if (e.target === typeshotModal) typeshotModal.style.display = "none";
 });
 
-// Global Keyboard Shortcuts (~ to toggle terminal, Esc to close modals)
+// ==========================================
+// SECRET TERMINAL TOGGLE (` or ~ key)
+// ==========================================
 document.addEventListener("keydown", (e) => {
-    if ((e.key === "~" || e.key === "`") && document.activeElement.tagName !== "INPUT") {
+    // Ignore if user is currently typing inside an input/textarea
+    if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+
+    if (e.key === "~" || e.key === "`" || e.code === "Backquote") {
         e.preventDefault();
-        if (secretTerminal.style.display === "flex") {
-            closeTerminal();
-        } else {
-            openTerminal();
+        const isOpen = terminalModal.style.display === "flex";
+        terminalModal.style.display = isOpen ? "none" : "flex";
+        if (!isOpen && terminalInput) {
+            setTimeout(() => terminalInput.focus(), 50);
         }
     }
 
-    if (e.key === "Escape") {
-        if (modal.style.display === "flex") closeCertModal();
-        if (secretTerminal.style.display === "flex") closeTerminal();
-        if (typeshotModal.style.display === "flex") typeshotModal.style.display = "none";
+    if (e.key === "Escape" && terminalModal.style.display === "flex") {
+        terminalModal.style.display = "none";
     }
 });
