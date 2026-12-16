@@ -8,6 +8,75 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Full-Page Right-Edge Background Bloom (Standing Bud -> Full Half-Blossom) -->
+    <div class="bloom-bg" aria-hidden="true">
+        <svg id="heroFlower" viewBox="0 0 420 760" preserveAspectRatio="xMaxYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <radialGradient id="petalWhiteOuter" cx="85%" cy="50%" r="85%">
+                    <stop offset="0%" stop-color="#e2c08d" stop-opacity="0.72"/>
+                    <stop offset="28%" stop-color="#dbeafe" stop-opacity="0.52"/>
+                    <stop offset="72%" stop-color="#93c5fd" stop-opacity="0.24"/>
+                    <stop offset="100%" stop-color="#06080f" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="petalWhiteInner" cx="88%" cy="50%" r="82%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+                    <stop offset="45%" stop-color="#e0e7ff" stop-opacity="0.55"/>
+                    <stop offset="88%" stop-color="#93c5fd" stop-opacity="0.16"/>
+                    <stop offset="100%" stop-color="#06080f" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="coreStamenGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#06080f" stop-opacity="0.96"/>
+                    <stop offset="45%" stop-color="#e2c08d" stop-opacity="0.9"/>
+                    <stop offset="75%" stop-color="#93c5fd" stop-opacity="0.35"/>
+                    <stop offset="100%" stop-color="#06080f" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="stemLine" x1="420" y1="410" x2="420" y2="760" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+                </linearGradient>
+            </defs>
+
+            <!-- Soft Ambient Aura -->
+            <circle id="flowerHalo" cx="420" cy="380" r="300" fill="url(#coreStamenGlow)" opacity="0.5"/>
+
+            <!-- Calyx Sepals at the Base of the Bud -->
+            <path id="sepalL" d="M420 408 C382 402 356 376 358 352 C382 364 404 386 420 408 Z" fill="#94a3b8" fill-opacity="0.45"/>
+            <path id="sepalR" d="M420 408 C452 402 472 376 470 352 C450 364 432 386 420 408 Z" fill="#94a3b8" fill-opacity="0.45"/>
+
+            <!-- 13 Outer Long Petals: Start standing upright at (420, 405) like a rose bud, then fan out 180 deg across the right edge -->
+            <g id="outerBloomRing">
+                <path class="b-outer" data-angle="-162" d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-144" d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-126" d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-108" d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-90"  d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-72"  d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-54"  d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-36"  d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="-18"  d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="0"    d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.9"/>
+                <path class="b-outer" data-angle="18"   d="M420 405 C382 310 384 145 420 55 C456 145 458 310 420 405 Z" fill="url(#petalWhiteOuter)" stroke="#ffffff" stroke-opacity="0.32" stroke-width="0.9"/>
+            </g>
+
+            <!-- 10 Inner Crown Petals (Cupped upright like a rose bud at top, opening wide as you scroll) -->
+            <g id="innerBloomRing">
+                <path class="b-inner" data-angle="-153" d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-135" d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-117" d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-99"  d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-81"  d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-63"  d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-45"  d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-27"  d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="-9"   d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+                <path class="b-inner" data-angle="9"    d="M420 405 C388 325 390 190 420 112 C450 190 452 325 420 405 Z" fill="url(#petalWhiteInner)" stroke="#ffffff" stroke-opacity="0.48" stroke-width="1"/>
+            </g>
+
+            <!-- Golden-White Stamen Heart (Revealed as the petals open wide) -->
+            <circle id="stamenRing" cx="420" cy="395" r="56" stroke="#e2c08d" stroke-width="2.2" stroke-dasharray="2 6" opacity="0"/>
+            <circle id="flowerCore" cx="420" cy="395" r="34" fill="#06080f" stroke="#e2c08d" stroke-width="1.5" opacity="0"/>
+        </svg>
+    </div>
 
     <!-- Navigation -->
     <nav class="navbar">
@@ -24,21 +93,45 @@
         </ul>
     </nav>
 
-    <!-- Hero Section -->
+        <!-- Hero Section -->
     <header class="hero" id="home">
-        <div class="hero-content">
-            <p class="greeting">Hello, I'm</p>
-            <h1>Aldon Dsouza</h1>
-            <h2>IT Graduate, AI & Software Builder</h2>
-            <p class="bio">Part coder, part <span id="chaosTrigger" class="chaos-word" title="Click to launch Mini-TypeShot">chaos</span>, fully curious: leveling up my AI and software game one bug at a time.</p>
-            <div class="hero-btns">
-                <a href="#projects" class="btn primary">View My Work</a>
-                <a href="assets/resume.pdf" target="_blank" class="btn secondary">Download Resume</a>
+        <div class="hero-grid">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1>Aldon Dsouza</h1>
+                <h2>IT Graduate, AI &amp; Software Builder</h2>
+                <p class="bio">Part coder, part <span id="chaosTrigger" class="chaos-word" title="Click to trigger system glitch">chaos</span>, fully curious: leveling up my AI and software game one bug at a time.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="assets/resume.pdf" target="_blank" class="btn secondary">Download Resume</a>
+                </div>
             </div>
+
+            <!-- Current Focus Card beside Hero Title -->
+            <aside class="now-box hero-focus" aria-label="Current Focus">
+                <div class="now-header">
+                    <span class="now-dot"></span>
+                    <span>CURRENT FOCUS // ACTIVE SPRINT</span>
+                </div>
+                <div class="now-items">
+                    <div class="now-item">
+                        <strong>Building @ SAE TECH</strong>
+                        <span>Architecting internal AI prototypes &amp; full-stack web foundations.</span>
+                    </div>
+                    <div class="now-item">
+                        <strong>Prototyping AI Triage</strong>
+                        <span>Developing a human-in-the-loop support intake assistant.</span>
+                    </div>
+                    <div class="now-item">
+                        <strong>Language &amp; Research Prep</strong>
+                        <span>Studying Korean (LKWU) &amp; sharpening explainable ML fundamentals.</span>
+                    </div>
+                </div>
+            </aside>
         </div>
     </header>
 
-    <!-- About Section -->
+    <!-- Tight, High-Impact About Section -->
     <section id="about" class="container">
         <div class="about-grid">
             <div class="about-left">
@@ -47,110 +140,255 @@
             </div>
             <div class="about-right">
                 <p>My foundation is in information technology, web development, and software engineering, alongside hands-on experience architecting web and AI solutions as co-founder of SAE TECH. I also developed strong professional experience in technical support and Amazon customer operations, where I worked with troubleshooting, clear communication, and problem resolution.</p>
-                <p>Today, my technical direction is applied machine learning and full-stack software development: combining Python, SQL, C#, and web technologies to build practical AI tools, explainable predictive systems, and reliable user-facing applications.</p>
+                    <p>Today, my technical direction is applied machine learning and full-stack software development: combining Python, SQL, C#, and web technologies to build practical AI tools, explainable predictive systems, and reliable user-facing applications.</p>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="container">
+    <!-- CHAPTER I: PROJECTS (Vertical Scroll-Driven Constellation) -->
+    <section id="projects" class="container" style="padding-bottom: 2.5rem;">
         <span class="chapter-tag">CHAPTER I // THE LAB</span>
-        <h2 class="section-title">Projects</h2>
-        <div class="grid">
-            <div class="card project-card" onclick="window.open('https://student-risk-predictor-ycw7jidniikmrknwthhxje.streamlit.app/', '_blank')">
-                <h3>AI-Powered Student Academic Risk System</h3>
-                <p>• Developed an end-to-end machine learning system and interactive Streamlit web dashboard to predict student dropout risk.</p>
-                <p>• Implemented Random Forest and Logistic Regression classifiers on the 4,424-record UCI dataset, resolving class imbalance with balanced weighting.</p>
-                <p>• Tuned decision thresholds to achieve 89% recall on at-risk students, prioritizing proactive intervention over false alarms.</p>
-                <p>• Integrated SHAP (TreeExplainer) to provide transparent, per-student risk attribution and global feature importance.</p>
-                <p>• Built and deployed the application to Streamlit Cloud, mapping raw categorical codes into clear, human-readable domain labels for academic advisors.</p>
-                <div class="tags"><span>Python</span><span>Random Forest</span><span>SHAP</span><span>Streamlit</span></div>
-                <div class="links">
-                    <a href="https://github.com/dsouzaaldon1311-boop/student-risk-predictor/" target="_blank" onclick="event.stopPropagation()"><i class="fab fa-github"></i> Code</a>
-                    <span class="live-badge"><i class="fas fa-external-link-alt"></i> Live Demo</span>
-                </div>
+        <h2 class="section-title" style="margin-bottom: 0.6rem;">Projects</h2>
+        <p class="constellation-sub" style="margin-bottom: 2rem;">Selected builds across applied machine learning, conversational AI guardrails, and interactive software.</p>
+
+        <div class="v-constellation" id="projectsVertical">
+            <!-- Left Vertical Constellation Stem -->
+            <div class="v-sky-track">
+                <div class="v-stem-line"></div>
+                <div class="v-stem-progress" id="projStemFill"></div>
             </div>
-            <div class="card project-card">
-                <h3>TypeShot (Typing Shooter Game)</h3>
-                <p>• Led the development of TypeShot, a Unity-based typing shooter game as the final-year B.Sc.(IT) project.</p>
-                <p>• Coordinated project planning, documentation, and team activities throughout the development lifecycle.</p>
-                <p>• Contributed to gameplay design, testing, debugging, and feature refinement to improve the overall user experience.</p>
-                <p>• Researched game mechanics and implementation approaches to support project development.</p>
-                <p>• Designed gameplay focused on improving players' typing speed and accuracy through interactive challenges.</p>
-                <div class="tags"><span>C#</span><span>Unity</span><span>Game Dev</span></div>
-            </div>
-            <div class="card project-card">
-                <div class="card-header-flex">
-                    <h3>Customer Support Triage & Handoff Assistant</h3>
-                    <span class="status-badge">In Development</span>
-                </div>
-                <p>• Designing a read-only conversational intake assistant that gathers customer issue details and asks targeted follow-up questions prior to live agent escalation.</p>
-                <p>• Structuring automated context summaries to transfer directly to Customer Service Associates, eliminating repetitive customer explanations and reducing Average Handle Time (AHT).</p>
-                <p>• Enforcing strict permission guardrails - preventing autonomous account edits, refunds, or policy overrides while keeping human agents in full control.</p>
-                <div class="tags"><span>Python</span><span>Generative AI</span><span>Prompt Engineering</span><span>Streamlit</span></div>
+
+            <!-- Right Vertical Story Nodes (Scroll-Activated) -->
+            <div class="v-nodes-list">
+                <!-- Project 01 -->
+                <article class="v-node-row is-active" data-step="0">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">PROJECT 01 // FINAL-YEAR CAPSTONE</span>
+                            <span class="star-date-pill">2025</span>
+                        </div>
+                        <h3>TypeShot (Typing Shooter Game)</h3>
+                        <ul class="star-bullets">
+                            <li>Led the development of TypeShot, a Unity-based typing shooter game as the final-year B.Sc. (IT) project.</li>
+                            <li>Coordinated project planning, documentation, and team activities throughout the development lifecycle.</li>
+                            <li>Contributed to gameplay design, testing, debugging, and feature refinement to improve user experience.</li>
+                            <li>Designed interactive challenges focused on improving players' typing speed and accuracy.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">C#</span>
+                            <span class="star-tech-pill">Unity</span>
+                            <span class="star-tech-pill">Game Dev</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 02 -->
+                <article class="v-node-row" data-step="1">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">PROJECT 02 // FLAGSHIP ML SYSTEM</span>
+                            <span class="star-date-pill">Sep – Nov 2026</span>
+                        </div>
+                        <h3>AI-Powered Student Academic Risk System</h3>
+                        <ul class="star-bullets">
+                            <li>Developed an end-to-end machine learning system and interactive Streamlit dashboard to predict student dropout risk.</li>
+                            <li>Trained Random Forest and Logistic Regression classifiers on the 4,424-record UCI dataset with balanced class weighting.</li>
+                            <li>Tuned decision thresholds to achieve 89% recall on at-risk students, prioritizing proactive intervention.</li>
+                            <li>Integrated SHAP (TreeExplainer) for transparent per-student risk attribution and deployed live to Streamlit Cloud.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">Python</span>
+                            <span class="star-tech-pill">Random Forest</span>
+                            <span class="star-tech-pill">SHAP</span>
+                            <span class="star-tech-pill">Streamlit</span>
+                        </div>
+                        <div class="star-actions-row">
+                            <a href="https://student-risk-predictor-ycw7jidniikmrknwthhxje.streamlit.app/" class="star-jump" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                            <a href="https://github.com/dsouzaaldon1311-boop/student-risk-predictor/" class="star-jump secondary-link" target="_blank" rel="noopener noreferrer">GitHub Code ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 03 -->
+                <article class="v-node-row" data-step="2">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">PROJECT 03 // IN DEVELOPMENT</span>
+                            <span class="star-date-pill">Dec 2026</span>
+                        </div>
+                        <h3>Customer Support Triage &amp; Handoff Assistant</h3>
+                        <ul class="star-bullets">
+                            <li>Designing a read-only conversational intake assistant that gathers customer issue details and asks targeted follow-ups prior to live escalation.</li>
+                            <li>Structuring automated context summaries for Customer Service Associates to eliminate repetitive explanations and lower Average Handle Time (AHT).</li>
+                            <li>Enforcing strict permission guardrails - preventing autonomous account edits, refunds, or policy overrides while keeping human agents in control.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">Python</span>
+                            <span class="star-tech-pill">Generative AI</span>
+                            <span class="star-tech-pill">Prompt Engineering</span>
+                            <span class="star-tech-pill">Streamlit</span>
+                        </div>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Work Experience Section -->
-    <section id="experience" class="container">
+    <!-- CHAPTER II: WORK EXPERIENCE (Vertical Scroll-Driven Constellation) -->
+    <section id="experience" class="container" style="padding-bottom: 2.5rem;">
         <span class="chapter-tag">CHAPTER II // THE FIELD</span>
-        <h2 class="section-title">Work Experience</h2>
-        <div class="timeline">
-            <div class="card">
-                <h3>Co-Founder & Developer</h3>
-                <p class="subtitle">SAE TECH | March 2026 - Present</p>
-                <ul>
-                    <li>Co-founded an IT solutions and software engineering venture delivering custom web applications, AI-integrated tools, and end-to-end technical architecture for client projects.</li>
-                    <li>Lead solution design, full-stack web development, and technical requirement gathering from initial discovery through deployment.</li>
-                    <li>Build and deploy practical digital products focused on clean user experience, scalable backend workflows, and reliable system performance.</li>
-                    <li>Manage client consultations, project scoping, and cross-functional collaboration across engineering and product delivery.</li>
-                </ul>
+        <h2 class="section-title" style="margin-bottom: 0.6rem;">Work Experience</h2>
+        <p class="constellation-sub" style="margin-bottom: 2rem;">Leveling up stage by stage - from freelance web builds and frontline tech ops to co-founding a software venture, with plenty more chapters ahead.</p>
+
+        <div class="v-constellation gold-theme" id="workVertical">
+            <div class="v-sky-track">
+                <div class="v-stem-line"></div>
+                <div class="v-stem-progress" id="workStemFill"></div>
             </div>
-            <div class="card">
-                <h3>Customer Service Associate (US Process)</h3>
-                <p class="subtitle">Foundever (Amazon) | Oct 2025 - Jan 2026</p>
-                <ul>
-                    <li>Managed high volume customer interactions through phone for Amazon USA customers.</li>
-                    <li>Resolved order issues, delivery delays, refunds, replacements, and account related concerns.</li>
-                    <li>Guided customers through order tracking, returns, and payment queries using internal support tools.</li>
-                    <li>Maintained strict quality metrics such as customer satisfaction score, call resolution rate, and handling time.</li>
-                    <li>Followed standard troubleshooting and escalation protocols to resolve complex cases.</li>
-                    <li>Documented every interaction accurately in the CRM system to ensure service continuity.</li>
-                    <li>Collaborated with team leads and quality analysts to maintain service standards.</li>
-                    <li>Handled peak volume periods such as sales events and holiday seasons while maintaining performance targets.</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>Technical Specialist & Support</h3>
-                <p class="subtitle">V Connect | Aug 2023 - Sep 2025</p>
-                <ul>
-                    <li>Handled customer inquiries through calls and emails, ensuring prompt and professional support.</li>
-                    <li>Resolved customer concerns efficiently while maintaining high service quality standards.</li>
-                    <li>Managed multiple customer interactions in a fast-paced environment.</li>
-                    <li>Collaborated with team members to improve customer satisfaction and operational performance.</li>
-                </ul>
-            </div>
-            <div class="card">
-                <h3>Freelancing Web Developer</h3>
-                <p class="subtitle">Self-Employed | Aug 2023 - Feb 2024</p>
-                <ul>
-                    <li>Developed and customized WordPress websites for multiple clients based on their business requirements.</li>
-                    <li>Created responsive and user-friendly web pages with contact forms and interactive features.</li>
-                    <li>Implemented website updates, bug fixes, and performance improvements to enhance user experience.</li>
-                    <li>Worked directly with clients to gather requirements, provide technical solutions, and ensure project satisfaction.</li>
-                </ul>
+
+            <div class="v-nodes-list">
+                <!-- Work 01 -->
+                <article class="v-node-row is-active" data-step="0">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">WORK 01 // SELF-EMPLOYED</span>
+                            <span class="star-date-pill">Aug 2023 – Feb 2024</span>
+                        </div>
+                        <h3>Freelancing Web Developer</h3>
+                        <ul class="star-bullets">
+                            <li>Developed and customized WordPress websites for multiple clients tailored to their business requirements.</li>
+                            <li>Created responsive, user-friendly web pages with contact forms and interactive features.</li>
+                            <li>Implemented website updates, bug fixes, and performance improvements to enhance user experience.</li>
+                            <li>Worked directly with clients to gather requirements, deliver technical solutions, and ensure project satisfaction.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">WordPress</span>
+                            <span class="star-tech-pill">HTML5 &amp; CSS3</span>
+                            <span class="star-tech-pill">JavaScript</span>
+                            <span class="star-tech-pill">Client Delivery</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Work 02 -->
+                <article class="v-node-row" data-step="1">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">WORK 02 // V CONNECT</span>
+                            <span class="star-date-pill">Aug 2023 – Sep 2025</span>
+                        </div>
+                        <h3>Technical Specialist &amp; Support</h3>
+                        <ul class="star-bullets">
+                            <li>Handled customer inquiries through calls and emails, ensuring prompt and professional technical support.</li>
+                            <li>Resolved customer concerns efficiently while maintaining high service quality standards.</li>
+                            <li>Managed multiple concurrent customer interactions in a fast-paced environment.</li>
+                            <li>Collaborated with team members to improve customer satisfaction and operational performance.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">Technical Support</span>
+                            <span class="star-tech-pill">Troubleshooting</span>
+                            <span class="star-tech-pill">Client Operations</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Work 03 -->
+                <article class="v-node-row" data-step="2">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">WORK 03 // FOUNDEVER (AMAZON)</span>
+                            <span class="star-date-pill">Oct 2025 – Jan 2026</span>
+                        </div>
+                        <h3>Customer Service Associate (US Process)</h3>
+                        <ul class="star-bullets">
+                            <li>Managed high-volume phone interactions for Amazon USA customers across peak sales and holiday seasons.</li>
+                            <li>Resolved order issues, delivery delays, refunds, replacements, and account concerns using internal support tools.</li>
+                            <li>Followed standard troubleshooting and escalation protocols while maintaining strict CSAT, resolution, and AHT metrics.</li>
+                            <li>Documented every interaction accurately in the CRM system and partnered with team leads and QA analysts.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">Amazon US Process</span>
+                            <span class="star-tech-pill">CRM Documentation</span>
+                            <span class="star-tech-pill">Escalation &amp; QA</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Work 04 -->
+                <article class="v-node-row" data-step="3">
+                    <div class="v-star-marker">
+                        <span class="v-star-ring"></span>
+                        <span class="v-star-core"></span>
+                    </div>
+                    <div class="v-info-card">
+                        <div class="star-info-top">
+                            <span class="star-badge">WORK 04 // SAE TECH</span>
+                            <span class="star-date-pill">March 2026 – Present</span>
+                        </div>
+                        <h3>Co-Founder &amp; Developer</h3>
+                        <ul class="star-bullets">
+                            <li>Co-founded an IT solutions and software engineering venture focused on building custom web applications, AI-integrated tools, and practical digital products.</li>
+                            <li>Architecting internal product prototypes - including human-in-the-loop AI triage workflows and establishing core full-stack development standards.</li>
+                            <li>Defining technical discovery, solution scoping, and agile delivery frameworks in preparation for onboarding early-stage clients.</li>
+                            <li>Leading web engineering, AI integration strategy, and technical operations alongside co-founders.</li>
+                        </ul>
+                        <div class="star-tags-row">
+                            <span class="star-tech-pill">Full-Stack Web</span>
+                            <span class="star-tech-pill">AI Integration</span>
+                            <span class="star-tech-pill">System Architecture</span>
+                        </div>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
+    <!-- Skills Section (Physical Card-Deck Stack + Side-by-Side Assembled Grid) -->
     <section id="skills" class="container">
         <span class="chapter-tag">TOOLKIT // CORE STACK</span>
-        <h2 class="section-title">Skills</h2>
-        <div class="grid">
-            <div class="card">
-                <h3>AI & Machine Learning</h3>
+        <div class="stack-header-row">
+            <h2 class="section-title" style="margin-bottom: 0;">Skills Architecture</h2>
+            <div class="stack-controls" role="group" aria-label="Skills Stack Controls">
+                <button type="button" class="stack-btn active" data-mode="03">03 · AI &amp; XAI</button>
+                <button type="button" class="stack-btn" data-mode="02">02 · Software</button>
+                <button type="button" class="stack-btn" data-mode="01">01 · Infra</button>
+                <button type="button" class="stack-btn" data-mode="assembled">Assembled</button>
+            </div>
+        </div>
+
+        <div class="deck-stage mode-single" id="deckStage">
+            <!-- Card 03: AI & XAI -->
+            <div class="deck-card is-front" data-card="03">
+                <div class="layer-meta">
+                    <span class="layer-index">03 // INTELLIGENCE &amp; EXPLAINABILITY</span>
+                    <span class="layer-role">Top Layer</span>
+                </div>
+                <h3>AI &amp; Machine Learning</h3>
+                <p class="deck-desc">Predictive modeling, SHAP feature attribution, and structured generative AI workflows.</p>
                 <ul class="skills-wrapper">
                     <li class="skill-badge">Python</li>
                     <li class="skill-badge">Machine Learning</li>
@@ -160,227 +398,346 @@
                     <li class="skill-badge">Prompt Engineering</li>
                 </ul>
             </div>
-            <div class="card">
-                <h3>Software & Web Development</h3>
+
+            <!-- Card 02: Software -->
+            <div class="deck-card is-back-1" data-card="02">
+                <div class="layer-meta">
+                    <span class="layer-index">02 // APPLICATION &amp; DATA LOGIC</span>
+                    <span class="layer-role">Middle Layer</span>
+                </div>
+                <h3>Software &amp; Web Development</h3>
+                <p class="deck-desc">Full-stack interfaces, relational database querying, interactive dashboards, and C# game logic.</p>
                 <ul class="skills-wrapper">
                     <li class="skill-badge">SQL (MySQL / SQLite)</li>
                     <li class="skill-badge">JavaScript</li>
-                    <li class="skill-badge">HTML5 & CSS3</li>
+                    <li class="skill-badge">HTML5 &amp; CSS3</li>
                     <li class="skill-badge">Streamlit</li>
-                    <li class="skill-badge">C# & Unity</li>
+                    <li class="skill-badge">C# &amp; Unity</li>
                     <li class="skill-badge">Java</li>
                 </ul>
             </div>
-            <div class="card">
-                <h3>Infrastructure & Developer Tools</h3>
+
+            <!-- Card 01: Infra -->
+            <div class="deck-card is-back-2" data-card="01">
+                <div class="layer-meta">
+                    <span class="layer-index">01 // NETWORKING &amp; RUNTIME FOUNDATION</span>
+                    <span class="layer-role">Base Layer</span>
+                </div>
+                <h3>Infrastructure &amp; Developer Tools</h3>
+                <p class="deck-desc">Version control, open-source switch networking, and cross-platform OS troubleshooting.</p>
                 <ul class="skills-wrapper">
-                    <li class="skill-badge">Git & GitHub</li>
-                    <li class="skill-badge">SONiC & Networking (BGP / VLAN)</li>
-                    <li class="skill-badge">Linux / Windows & macOS</li>
+                    <li class="skill-badge">Git &amp; GitHub</li>
+                    <li class="skill-badge">SONiC &amp; Networking (BGP / VLAN)</li>
+                    <li class="skill-badge">Linux / Windows &amp; macOS</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- Certificates Section -->
+    <!-- Certificates Section (Filterable Vault + Scroll Cascade) -->
     <section id="certificates" class="container">
         <span class="chapter-tag">CHAPTER III // THE ARSENAL</span>
-        <h2 class="section-title">Certificates & Simulations</h2>
-        <div class="grid">
-            <div class="card cert-card" data-cert="assets/certs/SONiC NVIDIA.pdf">
-                <h3>SONiC Essentials by NVIDIA</h3>
-                <p class="subtitle">NVIDIA | December 2026</p>
-                <p>Gained foundational expertise in Software for Open Networking in the Cloud (SONiC) architecture, CLI configuration, and open-source network switch management.</p>
+        <div class="stack-header-row">
+            <h2 class="section-title" style="margin-bottom: 0;">Certificates &amp; Simulations</h2>
+            <div class="stack-controls" id="certFilterBar" role="group" aria-label="Filter Certificates">
+                <button type="button" class="stack-btn active" data-filter="all">All (11)</button>
+                <button type="button" class="stack-btn" data-filter="ai-infra">AI, Cloud &amp; Networking</button>
+                <button type="button" class="stack-btn" data-filter="forage">Forage Simulations</button>
+                <button type="button" class="stack-btn" data-filter="core">ML &amp; Python Core</button>
+            </div>
+        </div>
+
+        <div class="grid" id="certGrid">
+            <div class="card cert-card" data-group="ai-infra" data-cert="assets/certs/SONiC NVIDIA.pdf">
+                <div>
+                    <h3>SONiC Essentials by NVIDIA</h3>
+                    <p class="subtitle">NVIDIA | December 2026</p>
+                    <p>Gained foundational expertise in Software for Open Networking in the Cloud (SONiC) architecture, CLI configuration, and open-source network switch management.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/Claude - AI fluency.pdf">
-                <h3>Claude Academy: AI Fluency: Framework and foundations</h3>
-                <p class="subtitle">Anthropic | December 2026</p>
-                <p>Applied the 4D Framework to structure generative AI workflows, engineer clear specifications, and evaluate model reasoning.</p>
+
+            <div class="card cert-card" data-group="ai-infra" data-cert="assets/certs/Claude - AI fluency.pdf">
+                <div>
+                    <h3>Claude Academy: AI Fluency: Framework and foundations</h3>
+                    <p class="subtitle">Anthropic | December 2026</p>
+                    <p>Applied the 4D Framework to structure generative AI workflows, engineer clear specifications, and evaluate model reasoning.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/NVIDIA Support.pdf">
-                <h3>NVIDIA Enterprise Support Portal</h3>
-                <p class="subtitle">NVIDIA | December 2026</p>
-                <p>Navigated the NVIDIA Enterprise Support Portal to manage support cases, access enterprise documentation, and streamline technical troubleshooting workflows.</p>
+
+            <div class="card cert-card" data-group="ai-infra" data-cert="assets/certs/NVIDIA Support.pdf">
+                <div>
+                    <h3>NVIDIA Enterprise Support Portal</h3>
+                    <p class="subtitle">NVIDIA | December 2026</p>
+                    <p>Navigated the NVIDIA Enterprise Support Portal to manage support cases, access enterprise documentation, and streamline technical troubleshooting workflows.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/BCG - GenAI.pdf">
-                <h3>BCG X: GenAI Job Simulation</h3>
-                <p class="subtitle">Forage | September 2026</p>
-                <p>Built an AI-powered financial chatbot prototype using Python and financial data extraction.</p>
+
+            <div class="card cert-card" data-group="forage" data-cert="assets/certs/BCG - GenAI.pdf">
+                <div>
+                    <h3>BCG X: GenAI Job Simulation</h3>
+                    <p class="subtitle">Forage | September 2026</p>
+                    <p>Built an AI-powered financial chatbot prototype using Python and financial data extraction.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/TATA - GenAI & DS.pdf">
-                <h3>Tata: Data Analytics Job Simulation</h3>
-                <p class="subtitle">Forage | September 2026</p>
-                <p>Performed predictive credit risk analytics and exploratory data modeling.</p>
+
+            <div class="card cert-card" data-group="forage" data-cert="assets/certs/TATA - GenAI & DS.pdf">
+                <div>
+                    <h3>Tata: Data Analytics Job Simulation</h3>
+                    <p class="subtitle">Forage | September 2026</p>
+                    <p>Performed predictive credit risk analytics and exploratory data modeling.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/British Airways - DS.pdf">
-                <h3>British Airways: Data Science Simulation</h3>
-                <p class="subtitle">Forage | September 2026</p>
-                <p>Trained predictive models to forecast customer booking conversions.</p>
+
+            <div class="card cert-card" data-group="forage" data-cert="assets/certs/British Airway - DS.pdf">
+                <div>
+                    <h3>British Airways: Data Science Simulation</h3>
+                    <p class="subtitle">Forage | September 2026</p>
+                    <p>Trained predictive models to forecast customer booking conversions.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/Walmart - Advanced SE.pdf">
-                <h3>Walmart: Advanced Software Engineering</h3>
-                <p class="subtitle">Forage | September 2026</p>
-                <p>Designed relational database schemas and software architecture solutions.</p>
+
+            <div class="card cert-card" data-group="forage" data-cert="assets/certs/Walmart - Advanced SE.pdf">
+                <div>
+                    <h3>Walmart: Advanced Software Engineering</h3>
+                    <p class="subtitle">Forage | September 2026</p>
+                    <p>Designed relational database schemas and software architecture solutions.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/ML 1.pdf">
-                <h3>Machine Learning Basics</h3>
-                <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
-                <p>Developed foundational machine learning workflows covering data preprocessing, supervised learning, and model training.</p>
+
+            <div class="card cert-card" data-group="core" data-cert="assets/certs/ML 1.pdf">
+                <div>
+                    <h3>Machine Learning Basics</h3>
+                    <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
+                    <p>Developed foundational machine learning workflows covering data preprocessing, supervised learning, and model training.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/ML 2.pdf">
-                <h3>Performance Evaluation with Machine Learning</h3>
-                <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
-                <p>Evaluated machine learning model accuracy and generalization using validation metrics and error analysis.</p>
+
+            <div class="card cert-card" data-group="core" data-cert="assets/certs/ML 2.pdf">
+                <div>
+                    <h3>Performance Evaluation with Machine Learning</h3>
+                    <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
+                    <p>Evaluated machine learning model accuracy and generalization using validation metrics and error analysis.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/Cyber Security.pdf">
-                <h3>Introduction to Cyber Security</h3>
-                <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
-                <p>Implemented core cybersecurity principles to identify digital threats and strengthen system protection.</p>
+
+            <div class="card cert-card" data-group="core" data-cert="assets/certs/Cyber Security.pdf">
+                <div>
+                    <h3>Introduction to Cyber Security</h3>
+                    <p class="subtitle">Vodafone Idea Foundation | July 2023</p>
+                    <p>Implemented core cybersecurity principles to identify digital threats and strengthen system protection.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
-            <div class="card cert-card" data-cert="assets/certs/Python.pdf">
-                <h3>Python Training Program (30 Hours)</h3>
-                <p class="subtitle">QUASTECH (Software Development, Digital Marketing, Outsourcing, Recruitment) | February 2023</p>
-                <p>Built foundational Python applications using core programming concepts, control structures, and data structures.</p>
+
+            <div class="card cert-card" data-group="core" data-cert="assets/certs/Python.pdf">
+                <div>
+                    <h3>Python Training Program (30 Hours)</h3>
+                    <p class="subtitle">QUASTECH (Software Development, Digital Marketing, Outsourcing, Recruitment) | February 2023</p>
+                    <p>Built foundational Python applications using core programming concepts, control structures, and data structures.</p>
+                </div>
                 <span class="view-cert"><i class="fas fa-expand"></i> View Certificate</span>
             </div>
         </div>
     </section>
 
-    <!-- Education Section -->
+    <!-- Education Section (Scroll-Revealed Graduation Photo Frame) -->
     <section id="education" class="container">
         <span class="chapter-tag">ACADEMICS // FOUNDATION</span>
         <h2 class="section-title">Education</h2>
-        <div class="card">
-            <h3>Bachelor of Science in Information Technology (B.Sc. IT)</h3>
-            <p class="subtitle">Shree L. R. Tiwari Degree College (University of Mumbai) | Graduated: 2025</p>
-            <p>CGPA: 7.5 | Core Focus: Python, Databases (SQL), Software Engineering, and Applied AI.</p>
+        <div class="card edu-showcase" id="eduShowcase">
+            <div class="edu-details">
+                <span class="star-badge">CLASS OF 2025 // UNIVERSITY OF MUMBAI</span>
+                <h3 style="margin-top: 0.45rem; font-size: 1.35rem;">Bachelor of Science in Information Technology (B.Sc. IT)</h3>
+                <p class="subtitle">Shree L. R. Tiwari Degree College of Commerce, Science &amp; Arts | Graduated: 2025</p>
+                <p><strong>CGPA: 7.5</strong> &middot; Core Focus: Python, Relational Databases (SQL), Software Engineering, and Applied AI.</p>
+                <p style="margin-top: 0.75rem; font-size: 0.9rem;">Culminated in leading the final-year capstone development of <em>TypeShot</em> alongside serving as Vice Technical Head on the Department of Sports &amp; Gymkhana Committee.</p>
+            </div>
+            <figure class="edu-photo-frame">
+                <img src="assets/education/graduation.webp" alt="Aldon Dsouza B.Sc. IT Graduation" loading="lazy">
+                <figcaption>Convocation // B.Sc. Information Technology (2025)</figcaption>
+            </figure>
         </div>
     </section>
 
-    <!-- Extracurriculars & Future Goals -->
+    <!-- CHAPTER IV: RESEARCH INTERESTS & FUTURE GOALS (Scroll-Linked Storytelling) -->
     <section id="goals" class="container two-col">
         <div>
-            <span class="chapter-tag">CHAPTER IV // BEYOND CODE</span>
-            <h2 class="section-title">Extracurriculars</h2>
-            <div class="card">
-                <ul>
-                    <li><strong>Leadership:</strong> Vice Technical Head, Sports Core Team (SLRTDC Gymkhana Committee).</li>
-                    <li><strong>Athletics:</strong> 1st Place Inter-Departmental Volleyball &amp; 2nd Place Basketball (Carpe Diem 2025); 2nd Place Inter-Collegiate Chess.</li>
-                    <li><strong>Languages:</strong> IELTS - 7.5/9, Currently studying Korean (LKWU).</li>
-                </ul>
-            </div>
-
-            <div class="card">
-                <div class="quest-top" style="margin-bottom: 0.6rem;">
-                    <h3 style="font-size: 1.05rem;">Research Interests</h3>
-                    <span class="quest-badge active">Exploring</span>
+            <span class="chapter-tag">CHAPTER IV // RESEARCH &amp; HORIZONS</span>
+            <h2 class="section-title">Research Interests</h2>
+            <div class="card research-stack">
+                <p class="goals-intro">Core technical problems I am actively investigating and building toward.</p>
+                <div class="goal-item">
+                    <span class="goal-num">R1</span>
+                    <div>
+                        <h4>Explainable AI (XAI) &amp; Calibrated Decisions</h4>
+                        <p>Transparent feature attribution (SHAP) and threshold calibration for high-stakes human workflows where false negatives carry real cost.</p>
+                    </div>
                 </div>
-                <ul>
-                    <li><strong>Explainable AI (XAI):</strong> Transparent model attribution (SHAP) and calibrated decision thresholds for high-stakes human workflows.</li>
-                    <li><strong>Human-in-the-Loop Systems:</strong> Safe conversational triage, guardrail design, and AI augmentation that keeps human operators in control.</li>
-                    <li><strong>Open Cloud Networking:</strong> Disaggregated network operating systems (SONiC) and resilient distributed infrastructure.</li>
-                </ul>
+                <div class="goal-item">
+                    <span class="goal-num">R2</span>
+                    <div>
+                        <h4>Human-in-the-Loop Conversational Systems</h4>
+                        <p>Read-only intake triage, strict permission guardrails, and structured context handoffs that augment operators without removing human control.</p>
+                    </div>
+                </div>
+                <div class="goal-item">
+                    <span class="goal-num">R3</span>
+                    <div>
+                        <h4>Open Cloud Networking &amp; Infrastructure</h4>
+                        <p>Disaggregated network operating systems (NVIDIA SONiC), BGP/VLAN routing architectures, and resilient distributed compute.</p>
+                    </div>
+                </div>
             </div>
         </div>
 
         <div>
-            <span class="chapter-tag">CHAPTER V // NEXT HORIZONS</span>
+            <span class="chapter-tag">&nbsp;</span>
             <h2 class="section-title">Future Goals</h2>
             <div class="card goals-card">
-                <p class="goals-intro">Building human-centric AI systems, growing real-world ventures, and taking the work on the road.</p>
+                <p class="goals-intro">Scaling independent engineering work, building global connections, and taking the craft on the road.</p>
                 <div class="goal-item">
                     <span class="goal-num">01</span>
                     <div>
-                        <h4>Build Human-Centric AI Augmentation &amp; Infrastructure</h4>
-                        <p>Push deeper into explainable ML, decision-support tools, and open-source cloud networking - designing systems that augment human judgment on top of rock-solid infrastructure.</p>
+                        <h4>Scale SAE TECH Into a Location-Independent Hub</h4>
+                        <p>Evolve SAE TECH from early-stage venture into a structured software practice capable of shipping production tools from a dedicated studio or on the move.</p>
                     </div>
                 </div>
                 <div class="goal-item">
                     <span class="goal-num">02</span>
                     <div>
-                        <h4>Scale SAE TECH Into a Location-Independent Hub</h4>
-                        <p>Evolve SAE TECH from early-stage client builds into a structured engineering practice with a dedicated workspace - shipping custom software and augmentation tools from my desk or on the move.</p>
+                        <h4>Ship Production AI Tools That Empower Operators</h4>
+                        <p>Bridge technical support operations and applied ML by turning prototypes like my triage assistant into reliable, real-world workflow products.</p>
                     </div>
                 </div>
                 <div class="goal-item">
                     <span class="goal-num">03</span>
                     <div>
-                        <h4>Work, Roam &amp; Build Global Connections</h4>
-                        <p>Combine remote systems engineering with travel - exploring new cities, collaborating across international tech ecosystems, and building genuine, high-signal relationships worldwide.</p>
-                    </div>
-                </div>
-                <div class="goal-item stealth-goal">
-                    <span class="goal-num">04</span>
-                    <div>
-                        <h4>Stealth Chapter <span class="quest-badge loading">Loading...</span></h4>
-                        <p>Sharpening my research fundamentals and studying Korean on the side for a major academic leap ahead. <em>Stay tuned.</em></p>
+                        <h4>Work, Roam &amp; Build Global Tech Connections</h4>
+                        <p>Combine remote systems engineering with international travel - collaborating across global tech ecosystems and building high-signal relationships.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Roaming & Side Quests -->
+    <!-- CHAPTER V: SCROLL-DRIVEN SIDE QUEST LOGBOOK -->
     <section id="quests" class="container">
-        <span class="chapter-tag">CHAPTER VI // FIELD LOGBOOK</span>
-        <h2 class="section-title">Roaming &amp; Side Quests</h2>
-        <div class="quest-grid">
-            <div class="quest-item">
-                <div class="quest-top">
-                    <strong>01 · Mumbai (Base Camp)</strong>
-                    <span class="quest-badge active">Active</span>
-                </div>
-                <div class="quest-gallery single">
-                    <img src="assets/quests/mumbai.webp" alt="Mumbai Base Camp">
-                </div>
-                <p class="quest-caption">Local trains, late-night debugging, and golden Myanmar-inspired architecture right in Mumbai's backyard.</p>
-            </div>
+        <span class="chapter-tag">CHAPTER V // FIELD &amp; CAMPUS LOGBOOK</span>
+        <h2 class="section-title">Side Quests</h2>
 
-            <div class="quest-item">
-                <div class="quest-top">
-                    <strong>02 · The Uttarakhand Expedition</strong>
-                    <span class="quest-badge done">Completed</span>
+        <div class="logbook-layout" id="questLogbook">
+            <!-- Left Sticky Visual & Coordinate Viewport -->
+            <aside class="logbook-stage" aria-live="polite">
+                <div class="stage-meta">
+                    <span class="star-badge" id="stageCoord">19.0760° N, 72.8777° E // MUMBAI</span>
+                    <span class="quest-badge active" id="stageStatus">Active</span>
                 </div>
-                <div class="stop-pills" id="uttarakhandPills">
-                    <button type="button" class="stop-pill active" data-stop="rishikesh">Rishikesh</button>
-                    <button type="button" class="stop-pill" data-stop="kedarnath">Kedarnath</button>
-                    <button type="button" class="stop-pill" data-stop="badrinath">Badrinath</button>
-                    <button type="button" class="stop-pill" data-stop="mana">Mana Village</button>
-                </div>
-                <div class="quest-gallery single">
-                    <img id="ukQuestImg" src="assets/quests/rishikesh.webp" alt="Rishikesh Rafting">
-                </div>
-                <p id="ukQuestCaption" class="quest-caption">Trading terminal screens for white-water rapids and river breezes in Rishikesh.</p>
-            </div>
 
-            <div class="quest-item">
-                <div class="quest-top">
-                    <strong>03 · Dubai &amp; Al Seef</strong>
-                    <span class="quest-badge done">Completed</span>
+                <!-- Dynamic Full-View Media Container (Images or PDFs) -->
+                <div class="stage-media-wrap" id="stageMediaWrap">
+                    <img id="stageMainImg" src="assets/quests/mumbai.webp" alt="Mumbai Base Camp">
                 </div>
-                <div class="quest-gallery double">
-                    <img src="assets/quests/al sheef.webp" alt="Al Seef Creek">
-                    <img src="assets/quests/burjuman.webp" alt="Burjuman">
-                </div>
-                <p class="quest-caption">Creekside old-town alleys by day, futuristic skylines and theme parks by night.</p>
-            </div>
 
-            <div class="quest-item">
-                <div class="quest-top">
-                    <strong>04 · Next Coordinate</strong>
-                    <span class="quest-badge loading">Loading...</span>
+                <!-- Animated Loading Screen Shown Only on LOG 05 -->
+                <div class="stage-loading-screen" id="stageLoadingScreen" style="display: none;">
+                    <div class="radar-pulse"></div>
+                    <span class="loading-code">[ TELEMETRY SYNC // NEXT COORDINATE ]</span>
+                    <div class="loading-bar-track">
+                        <div class="loading-bar-fill"></div>
+                    </div>
+                    <p>ENCRYPTED PIN // LOADING NEXT DESTINATION...</p>
+                    <span class="loading-sub">Practicing Hangul (LKWU) &middot; Packing light &middot; Coordinates locked until launch</span>
                 </div>
-                <p class="quest-caption">Packing light, practicing Hangul, and keeping the next pin strictly classified.</p>
+
+                <h3 id="stageTitle">01 · Mumbai (Base Camp)</h3>
+                <p id="stageSummary" class="quest-caption">Local trains, late-night debugging, and golden Myanmar-inspired architecture right in Mumbai's backyard.</p>
+            </aside>
+
+            <!-- Right Scrolling Narrative Chapters -->
+            <div class="logbook-chapters">
+                <!-- Entry 01: Mumbai -->
+                <article class="log-entry is-active"
+                         data-coord="19.0760° N, 72.8777° E // MUMBAI"
+                         data-status="Active"
+                         data-status-class="active"
+                         data-title="01 · Mumbai (Base Camp)"
+                         data-summary="Local trains, late-night debugging, and golden Myanmar-inspired architecture right in Mumbai's backyard."
+                         data-media="assets/quests/mumbai.webp">
+                    <span class="log-step">LOG 01 // HOME COORDINATE</span>
+                    <h3>Mumbai  -  Base Camp</h3>
+                    <p>Where every sprint starts: balancing SAE TECH product prototypes, applied ML experiments, and late-night code reviews between local train rides and coastal air.</p>
+                </article>
+
+                <!-- Entry 02: Uttarakhand Expedition -->
+                <article class="log-entry" id="ukLogEntry"
+                         data-coord="30.0869° N, 78.2676° E // UTTARAKHAND"
+                         data-status="Completed"
+                         data-status-class="done"
+                         data-title="02 · The Uttarakhand Expedition"
+                         data-summary="Trading terminal screens for white-water rapids and river breezes in Rishikesh."
+                         data-media="assets/quests/rishikesh.webp">
+                    <span class="log-step">LOG 02 // 9-DAY HIMALAYAN CIRCUIT</span>
+                    <h3>Rishikesh, Kedarnath, Badrinath &amp; Mana</h3>
+                    <p>A 9-day overland expedition across mountain passes, high-altitude camps near Kedarnath, and white-water rapids in Rishikesh. Switch checkpoints below:</p>
+                    <div class="stop-pills" id="uttarakhandPills" style="margin-top: 0.85rem;">
+                        <button type="button" class="stop-pill active" data-stop="rishikesh">Rishikesh</button>
+                        <button type="button" class="stop-pill" data-stop="kedarnath">Kedarnath</button>
+                        <button type="button" class="stop-pill" data-stop="badrinath">Badrinath</button>
+                        <button type="button" class="stop-pill" data-stop="mana">Mana Village</button>
+                    </div>
+                </article>
+
+                <!-- Entry 03: Dubai & Al Seef -->
+                <article class="log-entry"
+                         data-coord="25.2631° N, 55.3046° E // DUBAI"
+                         data-status="Completed"
+                         data-status-class="done"
+                         data-title="03 · Dubai &amp; Al Seef"
+                         data-summary="Creekside old-town alleys by day, futuristic skylines and theme parks by night."
+                         data-media="assets/quests/al sheef.webp|assets/quests/burjuman.webp">
+                    <span class="log-step">LOG 03 // GULF ROUTE</span>
+                    <h3>Dubai, Al Seef &amp; BurJuman</h3>
+                    <p>Exploring heritage wind-tower alleys along Dubai Creek at Al Seef contrasted against dense urban transit hubs and night skylines.</p>
+                </article>
+
+                <!-- Entry 04: Campus Leadership & Arena -->
+                <article class="log-entry"
+                         data-coord="SLRTDC // CAMPUS &amp; ARENA"
+                         data-status="Completed"
+                         data-status-class="done"
+                         data-title="04 · Campus Leadership &amp; Athletics"
+                         data-summary="Carpe Diem 2025 Trophy, Medals & 1st Place Inter-Departmental Volleyball Certificate."
+                         data-media="assets/quests/medals-trophy.webp">
+                    <span class="log-step">LOG 04 // LEADERSHIP &amp; COMPETITIVE PLAY</span>
+                    <h3>Gymkhana Sports Core &amp; Tournament Podiums</h3>
+                    <ul class="quest-bullets">
+                        <li><strong>Vice Technical Head:</strong> Sports Core Team, SLRTDC Department of Sports &amp; Gymkhana Committee.</li>
+                        <li><strong>Court Podiums:</strong> 1st Place Inter-Departmental Volleyball &amp; 2nd Place Basketball (Carpe Diem 2025).</li>
+                        <li><strong>Strategy:</strong> 2nd Place Inter-Collegiate Chess Tournament.</li>
+                    </ul>
+                </article>
+
+                <!-- Entry 05: Next Coordinate (Animated Loading Screen) -->
+                <article class="log-entry"
+                         data-coord="NEXT COORDINATE // LOADING"
+                         data-status="Loading..."
+                         data-status-class="loading"
+                         data-title="05 · Next Coordinate &amp; Language Prep"
+                         data-summary="Sharpening Korean fluency (LKWU) and IELTS 7.5 while keeping the next pin off the public map."
+                         data-loading="true">
+                    <span class="log-step">LOG 05 // UPCOMING HORIZON</span>
+                    <h3>Korean Fluency, IELTS 7.5 &amp; Next Pin</h3>
+                    <p>Sharpening Hangul and King Sejong Korean through LKWU alongside IELTS Band 7.5/9.0 - while keeping the next destination strictly off the public map until launch.</p>
+                </article>
             </div>
         </div>
     </section>
@@ -424,6 +781,13 @@
                 <p class="term-accent">Welcome to Aldon's Logbook Terminal v2.6</p>
                 <p>Type <span class="term-cmd">help</span> to see available commands, or press <span class="term-cmd">Esc</span> to exit.</p>
             </div>
+            <div id="dinoContainer" class="dino-container" style="display: none;">
+                <div class="dino-hud">
+                    <span>RUNNER.EXE // [SPACE / ↑] JUMP · [Q] QUIT</span>
+                    <span id="dinoScore">HI 00000 | 00000</span>
+                </div>
+                <canvas id="dinoCanvas" width="580" height="140"></canvas>
+            </div>
             <div class="terminal-input-row">
                 <span class="term-prompt">aldon@portfolio:~$</span>
                 <input type="text" id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type a command...">
@@ -431,22 +795,8 @@
         </div>
     </div>
 
-    <!-- Mini-TypeShot Easter Egg Modal ("chaos" click) -->
-    <div id="typeshotModal" class="easter-modal">
-        <div class="typeshot-window">
-            <div class="terminal-header">
-                <span>MINI-TYPESHOT // SYSTEM OVERRIDE</span>
-                <button id="closeTypeshot" class="easter-close">&times;</button>
-            </div>
-            <div class="typeshot-body">
-                <p class="typeshot-sub">Type the target keyword below to clear incoming system bugs (<span id="tsProgress">0</span>/6)</p>
-                <div id="tsTargetWord" class="ts-target">PYTHON</div>
-                <input type="text" id="tsInput" class="ts-input" autocomplete="off" spellcheck="false" placeholder="TYPE HERE...">
-                <p id="tsFeedback" class="ts-feedback"></p>
-            </div>
-        </div>
-    </div>
-
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="script.js"></script>
     
     <!-- Keep Quest 02 stop images cached & decoded in memory -->
